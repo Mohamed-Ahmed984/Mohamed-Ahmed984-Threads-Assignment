@@ -15,21 +15,25 @@ public sealed class InvoiceExportService
         _invoices = invoices;
     }
 
-    public void ExportAllPending()
+    public async Task ExportAllPendingAsync()
     {
         var watch = Stopwatch.StartNew();
-        List<Order> orders = _db.GetPendingOrders();
+        var tasks = new List<Task>();
+        foreach (var order in await _db.GetPendingOrdersAsync())
+            tasks.Add(ExportAsync(order.Id));
 
-        foreach (Order order in orders)
-        {
-            Order fresh = _db.GetOrderById(order.Id)
-                ?? throw new InvalidOperationException($"Order {order.Id} missing");
-
-            CustomerProfile customer = _customers.ReadProfile(fresh.CustomerId);
-            string path = _invoices.WriteInvoice(fresh, customer);
-            Console.WriteLine($"Wrote {path}");
-        }
+        foreach (var task in tasks)
+            await task;
 
         Console.WriteLine($"Export finished in {watch.Elapsed.TotalSeconds:F1} s");
+    }
+
+    private async Task ExportAsync(int id)
+    {
+        var order = await _db.GetOrderByIdAsync(id)
+            ?? throw new InvalidOperationException($"Order {id} missing");
+        var customer = await _customers.ReadProfileAsync(order.CustomerId);
+        var path = await _invoices.WriteInvoiceAsync(order, customer);
+        Console.WriteLine($"Wrote {path}");
     }
 }
