@@ -51,11 +51,13 @@ class IncomingOrderRepository
     }
 }
 
-class OrderRepository
+class OrderRepository(IEnumerable<int>? failSaveForOrderIds = null)
 {
     public async Task SaveAsync(Order order, CancellationToken ct)
     {
         await Delay.Write($"Order #{order.Id}", ct);
+        if (order.Status == OrderStatus.Completed && failSaveForOrderIds?.Contains(order.Id) == true)
+            throw new DatabaseWriteException("Connection lost during commit");
         await JsonFileStore.UpdateAsync<Order>(Orders, rows =>
         {
             rows.RemoveAll(x => x.Id == order.Id);
