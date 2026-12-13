@@ -29,6 +29,7 @@ class Program
                     case "phase1": await Phase1Runner.RunAsync(cts.Token); break;
                     case "phase2": await Phase2.Phase2Runner.RunAsync(cts.Token); break;
                     case "phase3": await Phase3.Phase3Runner.RunAsync(cts.Token); break;
+                    case "phase4": await Phase4.Phase4Runner.RunAsync(cts.Token); break;
                     case "experiments": await Phase3Runner.ExperimentsAsync(cts.Token); break;
                     default: throw new ArgumentException("Unknown phase");
                 }

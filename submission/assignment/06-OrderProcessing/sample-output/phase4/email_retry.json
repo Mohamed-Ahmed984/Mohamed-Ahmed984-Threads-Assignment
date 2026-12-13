@@ -1,0 +1,12 @@
+[
+  {
+    "id": "dd5004e5-153b-416c-9b94-36f8dad4c4ba",
+    "orderId": 17,
+    "to": "karim.samir@example.com",
+    "subject": "Order #17 confirmed",
+    "body": "Total: 687.30",
+    "sentAt": "2026-12-13T12:42:49.769106+02:00",
+    "attempts": 4,
+    "lastError": "SMTP unavailable"
+  }
+]
