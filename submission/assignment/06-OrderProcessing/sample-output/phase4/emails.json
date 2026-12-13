@@ -1,0 +1,402 @@
+[
+  {
+    "id": "9a92c7e1-af96-45b3-a549-732b8f398caf",
+    "orderId": 16,
+    "to": "nour.khaled@example.com",
+    "subject": "Order #16 confirmed",
+    "body": "Total: 413.40",
+    "sentAt": "2026-12-13T12:42:39.5475615+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "4df7958a-25f9-4c4d-91dc-805e1b5d3c5f",
+    "orderId": 11,
+    "to": "ahmed.ali@example.com",
+    "subject": "Order #11 confirmed",
+    "body": "Total: 89.30",
+    "sentAt": "2026-12-13T12:42:39.8910221+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "0d27e9ad-a052-446a-98fb-1578459790ab",
+    "orderId": 20,
+    "to": "dina.fathy@example.com",
+    "subject": "Order #20 confirmed",
+    "body": "Total: 1012.50",
+    "sentAt": "2026-12-13T12:42:40.8406901+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "f8dc36e0-d8f1-4b33-9a51-4680214fc5c1",
+    "orderId": 19,
+    "to": "hassan.tarek@example.com",
+    "subject": "Order #19 confirmed",
+    "body": "Total: 76.90",
+    "sentAt": "2026-12-13T12:42:41.186509+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "1697f57a-c205-4652-b72a-6dc70afd4749",
+    "orderId": 1,
+    "to": "ahmed.ali@example.com",
+    "subject": "Order #1 confirmed",
+    "body": "Total: 980.00",
+    "sentAt": "2026-12-13T12:42:41.5541843+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "cbe729e6-ca6e-4b1c-b87e-1e2ce2968cbd",
+    "orderId": 2,
+    "to": "sara.mohamed@example.com",
+    "subject": "Order #2 confirmed",
+    "body": "Total: 767.30",
+    "sentAt": "2026-12-13T12:42:41.9631617+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "eb8bcb2e-55ab-4529-9f2d-4401d8f7ff87",
+    "orderId": 7,
+    "to": "karim.samir@example.com",
+    "subject": "Order #7 confirmed",
+    "body": "Total: 218.00",
+    "sentAt": "2026-12-13T12:42:42.1653487+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "8f191072-a530-4e75-ab58-95b8ec7948d2",
+    "orderId": 6,
+    "to": "nour.khaled@example.com",
+    "subject": "Order #6 confirmed",
+    "body": "Total: 42.90",
+    "sentAt": "2026-12-13T12:42:42.8099449+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "056deda2-4355-49dd-beb8-de2178b8ba33",
+    "orderId": 14,
+    "to": "youssef.adel@example.com",
+    "subject": "Order #14 confirmed",
+    "body": "Total: 149.45",
+    "sentAt": "2026-12-13T12:42:43.8814786+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "9d91bd17-1e38-4b91-a0b3-722225d9200c",
+    "orderId": 3,
+    "to": "omar.hassan@example.com",
+    "subject": "Order #3 confirmed",
+    "body": "Total: 146.70",
+    "sentAt": "2026-12-13T12:42:46.5195792+02:00",
+    "attempts": 3,
+    "lastError": null
+  },
+  {
+    "id": "55bdb61a-17d3-452a-9035-eb8b1a62bc75",
+    "orderId": 1002,
+    "to": "test@example.com",
+    "subject": "Order #1002 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:06.6660333+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "7093bdfc-3ea0-4687-b9ca-7e93c9b2f5f7",
+    "orderId": 1003,
+    "to": "test@example.com",
+    "subject": "Order #1003 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:06.6669669+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "bf979a68-ae11-4926-8104-2a68c1f3a69a",
+    "orderId": 1004,
+    "to": "test@example.com",
+    "subject": "Order #1004 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:06.6676924+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "34bb358d-8a85-47c2-81d4-58490ec25d55",
+    "orderId": 1001,
+    "to": "test@example.com",
+    "subject": "Order #1001 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:06.6681616+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "df3b0bd2-c513-48d5-a1b0-60cd08ee53a9",
+    "orderId": 1005,
+    "to": "test@example.com",
+    "subject": "Order #1005 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:07.674476+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "72fdd338-9f80-4514-9924-2a2a6d1adf50",
+    "orderId": 1008,
+    "to": "test@example.com",
+    "subject": "Order #1008 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:07.6752976+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "6f58d9c2-57b8-4587-8151-8f9a849f3608",
+    "orderId": 1007,
+    "to": "test@example.com",
+    "subject": "Order #1007 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:07.6756671+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "7ace9c38-27b2-4461-b7a4-86ff774d2c3a",
+    "orderId": 1006,
+    "to": "test@example.com",
+    "subject": "Order #1006 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:07.6762772+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "08197656-d9bc-448d-8635-0e20131ec4a0",
+    "orderId": 1009,
+    "to": "test@example.com",
+    "subject": "Order #1009 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:08.678554+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "ec2a5b64-f281-4e6d-96c8-38fedece0488",
+    "orderId": 1012,
+    "to": "test@example.com",
+    "subject": "Order #1012 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:08.679097+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "8afc9ab3-f15f-4ff1-93c0-3f6a3afa0960",
+    "orderId": 1011,
+    "to": "test@example.com",
+    "subject": "Order #1011 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:08.6797613+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "9e76719e-41a8-40fd-81ec-4e7c32520a34",
+    "orderId": 1010,
+    "to": "test@example.com",
+    "subject": "Order #1010 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:08.6801102+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "182d1d9d-ba8b-491d-a7f8-aad587fd7b15",
+    "orderId": 1014,
+    "to": "test@example.com",
+    "subject": "Order #1014 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:09.6898524+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "e87e7465-6052-4791-bf45-e8c760ac6a8d",
+    "orderId": 1015,
+    "to": "test@example.com",
+    "subject": "Order #1015 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:09.6907426+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "0b751788-3edc-4caa-83ad-ce3c03925f81",
+    "orderId": 1016,
+    "to": "test@example.com",
+    "subject": "Order #1016 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:09.6913667+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "fed92372-ccad-41e6-89c8-8c1c4fe6082f",
+    "orderId": 1013,
+    "to": "test@example.com",
+    "subject": "Order #1013 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:09.6919033+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "a13813cf-f2fc-4e99-a440-5868ea117d7a",
+    "orderId": 1017,
+    "to": "test@example.com",
+    "subject": "Order #1017 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:10.6935656+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "0b10efb4-4293-4516-b6ba-64cf391553a2",
+    "orderId": 1018,
+    "to": "test@example.com",
+    "subject": "Order #1018 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:10.6946458+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "d47a619b-522e-4868-a272-9679e6fee5f4",
+    "orderId": 1019,
+    "to": "test@example.com",
+    "subject": "Order #1019 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:10.6952921+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "a90de936-9685-48b7-b84d-c6be357e72f2",
+    "orderId": 1020,
+    "to": "test@example.com",
+    "subject": "Order #1020 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:10.6978826+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "fc961dc3-07b9-4bb7-8da3-9b2ca25ffe53",
+    "orderId": 1021,
+    "to": "test@example.com",
+    "subject": "Order #1021 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:11.70248+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "50e64a63-3d32-4694-8c6e-20f22efe03ec",
+    "orderId": 1024,
+    "to": "test@example.com",
+    "subject": "Order #1024 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:11.7035043+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "e118e93d-5ecc-41f8-bf89-79b49c012400",
+    "orderId": 1022,
+    "to": "test@example.com",
+    "subject": "Order #1022 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:11.7039068+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "5f6ccdd3-51d9-4c98-829d-631a2551eaaa",
+    "orderId": 1023,
+    "to": "test@example.com",
+    "subject": "Order #1023 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:11.704238+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "181e68b7-875d-4235-a2c8-ee4cfce8ebfe",
+    "orderId": 1028,
+    "to": "test@example.com",
+    "subject": "Order #1028 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:12.7035869+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "61146770-4f9f-487e-bfc0-8e89754c6f04",
+    "orderId": 1025,
+    "to": "test@example.com",
+    "subject": "Order #1025 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:12.7040564+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "606ebe64-0cad-416e-9086-880da50eae67",
+    "orderId": 1026,
+    "to": "test@example.com",
+    "subject": "Order #1026 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:12.7043144+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "6afc7d9d-ea23-4f44-bb26-6221097d2a0c",
+    "orderId": 1027,
+    "to": "test@example.com",
+    "subject": "Order #1027 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:12.7046079+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "a2518f4d-74b8-4bc6-84d0-539e5b41190f",
+    "orderId": 1029,
+    "to": "test@example.com",
+    "subject": "Order #1029 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:13.7081232+02:00",
+    "attempts": 1,
+    "lastError": null
+  },
+  {
+    "id": "9370003e-a426-4c7f-a06d-5007951a5a54",
+    "orderId": 1030,
+    "to": "test@example.com",
+    "subject": "Order #1030 confirmed",
+    "body": "Total: 0.00",
+    "sentAt": "2026-12-13T12:43:13.7088597+02:00",
+    "attempts": 1,
+    "lastError": null
+  }
+]
