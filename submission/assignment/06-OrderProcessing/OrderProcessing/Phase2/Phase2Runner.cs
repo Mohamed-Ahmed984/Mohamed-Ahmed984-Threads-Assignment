@@ -49,7 +49,7 @@ class Phase2Runner
             await new OrderValidator().ValidateOrderAsync(o, ct);
             await new OrderRepository().SaveAsync(o, ct);
         }
-        catch (OperationCanceledException) { await Program.Cancel(o); }
+        catch (OperationCanceledException) { await Program.Cancel(o, CancellationToken.None); }
     }
 
     public static async Task RunAsync(CancellationToken ct)
@@ -97,7 +97,7 @@ class Phase2Runner
             {
                 Log.Error($"Order #{o.Id} {job.Status}: {e.Message}");
                 await workers[index].ReleaseAsync(CancellationToken.None);
-                if (e is OperationCanceledException) await Program.Cancel(o);
+                if (e is OperationCanceledException) await Program.Cancel(o, CancellationToken.None);
                 else
                 {
                     o.Status = OrderStatus.Failed;

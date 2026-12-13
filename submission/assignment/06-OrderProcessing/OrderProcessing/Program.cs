@@ -1,10 +1,10 @@
 class Program
 {
-    public static Task Cancel(Order o)
+    public static Task Cancel(Order o, CancellationToken ct)
     {
         o.Status = OrderStatus.Pending;
         o.FailureReason = "Cancelled";
-        return new OrderRepository().SaveAsync(o, CancellationToken.None);
+        return new OrderRepository().SaveAsync(o, ct);
     }
 
     static async Task Main(string[] args)

@@ -39,17 +39,17 @@ class OrderProcessor(CustomerService customers, InventoryService stock, PricingS
             step++;
         }
 
-        async Task<bool> Stop(OrderStatus status, string reason, CancellationToken cleanup)
+        async Task<bool> Stop(OrderStatus status, string reason, CancellationToken ct)
         {
             Report(reason);
             if (held)
             {
-                await stock.ReleaseStockAsync(o, cleanup);
+                await stock.ReleaseStockAsync(o, ct);
                 held = false;
             }
             o.Status = status;
             o.FailureReason = reason;
-            await orders.SaveAsync(o, cleanup);
+            await orders.SaveAsync(o, ct);
             return false;
         }
 

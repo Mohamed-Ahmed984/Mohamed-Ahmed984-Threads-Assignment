@@ -16,7 +16,7 @@ class Phase1Runner
         {
             ct.ThrowIfCancellationRequested();
             try { sync.ValidateOrder(o, ct); }
-            catch (OperationCanceledException) { await Program.Cancel(o); throw; }
+            catch (OperationCanceledException) { await Program.Cancel(o, CancellationToken.None); throw; }
         }
         sw.Stop();
         Log.Stats("Sync Time", sw);
@@ -24,18 +24,22 @@ class Phase1Runner
         orders = await incoming.GetAllAsync(ct);
         Log.Start();
         var clock = Stopwatch.StartNew();
+        var validationTime = new Stopwatch();
         foreach (var o in orders)
         {
             ct.ThrowIfCancellationRequested();
             try
             {
+                validationTime.Start();
                 await validator.ValidateOrderAsync(o, ct);
+                validationTime.Stop();
                 await repo.SaveAsync(o, ct);
             }
-            catch (OperationCanceledException) { await Program.Cancel(o); throw; }
+            catch (OperationCanceledException) { await Program.Cancel(o, CancellationToken.None); throw; }
         }
         clock.Stop();
         Log.Stats("Async Time", clock);
+        Log.Stats("Async validation only", validationTime);
         var valid = await repo.GetByStatusAsync(OrderStatus.Validated, ct);
         var rejected = await repo.GetByStatusAsync(OrderStatus.Rejected, ct);
         Log.Info($"===== Validation Summary ===== Total Orders: {valid.Count + rejected.Count}");

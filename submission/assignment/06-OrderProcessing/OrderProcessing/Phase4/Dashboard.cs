@@ -17,20 +17,20 @@ class CustomerDashboardService(int[] failPaymentsForCustomerIds)
         List<PaymentTransaction> payments = [];
         List<EmailMessage> emails = [];
 
-        async Task Profile(CancellationToken token) =>
-            customer = await new CustomerService().GetCustomerAsync(customerId, token);
-        async Task History(CancellationToken token) =>
-            orders = (await new OrderRepository().GetAllAsync(token)).FindAll(o => o.CustomerId == customerId);
-        async Task Charges(CancellationToken token)
+        async Task Profile(CancellationToken ct) =>
+            customer = await new CustomerService().GetCustomerAsync(customerId, ct);
+        async Task History(CancellationToken ct) =>
+            orders = (await new OrderRepository().GetAllAsync(ct)).FindAll(o => o.CustomerId == customerId);
+        async Task Charges(CancellationToken ct)
         {
-            await Delay.Query("Payments", token);
+            await Delay.Query("Payments", ct);
             if (failPaymentsForCustomerIds.Contains(customerId)) throw new TimeoutException("Payments store timeout");
-            payments = await JsonFileStore.ReadAsync<PaymentTransaction>(Payments, token);
+            payments = await JsonFileStore.ReadAsync<PaymentTransaction>(Payments, ct);
         }
-        async Task Mail(CancellationToken token)
+        async Task Mail(CancellationToken ct)
         {
-            await Delay.Query("Emails", token);
-            emails = await JsonFileStore.ReadAsync<EmailMessage>(Emails, token);
+            await Delay.Query("Emails", ct);
+            emails = await JsonFileStore.ReadAsync<EmailMessage>(Emails, ct);
         }
         var all = Task.WhenAll(Profile(ct), History(ct), Charges(ct), Mail(ct));
         try { await all; }
