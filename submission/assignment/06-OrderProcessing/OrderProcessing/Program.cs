@@ -27,6 +27,7 @@ class Program
                 switch (mode)
                 {
                     case "phase1": await Phase1Runner.RunAsync(cts.Token); break;
+                    case "phase2": await Phase2.Phase2Runner.RunAsync(cts.Token); break;
                     default: throw new ArgumentException("Unknown phase");
                 }
             }

@@ -19,7 +19,7 @@ class CouponRepository
     }
 }
 
-class ProductRepository
+partial class ProductRepository
 {
     public async Task<Product?> GetByIdAsync(int id, CancellationToken ct)
     {
