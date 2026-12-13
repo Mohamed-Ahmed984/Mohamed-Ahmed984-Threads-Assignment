@@ -31,7 +31,7 @@ foreach (Thread t in viewers)
 foreach (Thread t in producers)
     t.Join();
 
-hub.ProducersDone = true;
+hub.EmailJobs.CompleteAdding();
 w1.Join();
 w2.Join();
 
